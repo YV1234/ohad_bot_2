@@ -1,1 +1,1 @@
-worker: python sql.py
+worker: python ohad_bot.py
