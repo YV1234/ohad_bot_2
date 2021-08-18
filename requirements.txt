@@ -1,2 +1,6 @@
 discord.py
 asyncio
+datetime
+asyncpg
+random
+os
